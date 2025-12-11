@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragrance Store - Body Mists</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Maison d’Aura</div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Pure Elixir</a></li>
+                <li><a href="aroma.html">Aromeo</a></li>
+                <li><a href="airfreshener.html">Car Cologne</a></li>
+                <li><a href="bodymist.html">AuraMists</a></li>
+                <li><a href="#" class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Refreshing Body Mists</h1>
+            <p>Stay fresh and confident with our luxurious body mists collection.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/bodymist.png" alt="Body Mists">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Body Mists</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist1.png" alt="Body Mist 1">
+                <h3>Champagne Toast</h3>
+                <p>₦3,800</p>
+                <button class="add-to-cart" data-name="Champagne Toast" data-price="3800">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist2.png" alt="Body Mist 2">
+                <h3>I Do</h3>
+                <p>₦3,900</p>
+                <button class="add-to-cart" data-name="I Do" data-price="3900">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist3.png" alt="Body Mist 3">
+                <h3>Guess</h3>
+                <p>₦3,700</p>
+                <button class="add-to-cart" data-name="Guess" data-price="3700">Add to Cart</button>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist4.png" alt="Body Mist 4">
+                <h3>Body Fantasies</h3>
+                <p>₦4,000</p>
+                <button class="add-to-cart" data-name="Body Fantasies" data-price="4000">Add to Cart</button>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist5.png" alt="Body Mist 5">
+                <h3>Victoria Secret</h3>
+                <p>₦3,850</p>
+                <button class="add-to-cart" data-name="Victoria Secret" data-price="3850">Add to Cart</button>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist6.png" alt="Body Mist 6">
+                <h3>Bespoke London</h3>
+                <p>₦3,950</p>
+                <button class="add-to-cart" data-name="Bespoke London" data-price="3950">Add to Cart</button>
+            </div>
+            <!-- Product 7 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist7.png" alt="Body Mist 7">
+                <h3>Bodycology</h3>
+                <p>₦3,900</p>
+                <button class="add-to-cart" data-name="Bodycology" data-price="3900">Add to Cart</button>
+            </div>
+            <!-- Product 8 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist8.png" alt="Body Mist 8">
+                <h3>Impulse Self Love</h3>
+                <p>₦3,750</p>
+                <button class="add-to-cart" data-name="Impulse Self Love" data-price="3750">Add to Cart</button>
+            </div>
+            <!-- Product 9 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist9.png" alt="Body Mist 9">
+                <h3>Nutrius Botanical Bliss</h3>
+                <p>₦4,050</p>
+                <button class="add-to-cart" data-name="Nutrius Botanical Bliss" data-price="4050">Add to Cart</button>
+            </div>
+            <!-- Product 10 -->
+            <div class="product-card glass-card">
+                <img src="images/bodymist10.png" alt="Body Mist 10">
+                <h3>So…? Unique</h3>
+                <p>₦3,800</p>
+                <button class="add-to-cart" data-name="So…? Unique" data-price="3800">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>Shopping Cart <span id="cart-count-header">0</span></h3>
+        <button id="closeCartBtn" class="close-cart">×</button>
+    </div>
+
+    <ul id="cartItems" class="cart-items"></ul>
+
+    <div class="cart-summary">
+        <p>SUBTOTAL: <span id="cartTotal">₦0</span></p>
+        <a href="#" class="coupon">Have a Coupon?</a>
+        <button id="checkoutBtn" class="checkout-btn">CHECKOUT →</button>
+    </div>
+</div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

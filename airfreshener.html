@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragrance Store - Air Fresheners</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Maison d’Aura</div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Pure Elixir</a></li>
+                <li><a href="aroma.html">Aromeo</a></li>
+                <li><a href="airfreshener.html">Car Cologne</a></li>
+                <li><a href="bodymist.html">AuraMists</a></li>
+                <li><a href="#" class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Freshen Every Corner</h1>
+            <p>Our premium air fresheners bring life and fragrance to your home and office.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/car.png" alt="Air Fresheners">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Air Fresheners</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card neon-card">
+                <img src="images/car1.png" alt="Air Freshener 1">
+                <h3>Little Trees</h3>
+                <p>₦3,500</p>
+                <button class="add-to-cart" data-name="Little Trees" data-price="3500">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card neon-card">
+                <img src="images/car2.png" alt="Air Freshener 2">
+                <h3>NIX LONDON UK YES</h3>
+                <p>₦4,000</p>
+                <button class="add-to-cart" data-name="NIX LONDON UK YES" data-price="4000">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card neon-card">
+                <img src="images/car3.png" alt="Air Freshener 3">
+                <h3>Febreze</h3>
+                <p>₦3,800</p>
+                <button class="add-to-cart" data-name="Febreze" data-price="3800">Add to Cart</button>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card neon-card">
+                <img src="images/car4.png" alt="Air Freshener 4">
+                <h3>GelSplash</h3>
+                <p>₦4,200</p>
+                <button class="add-to-cart" data-name="GelSplash" data-price="4200">Add to Cart</button>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card neon-card">
+                <img src="images/car5.png" alt="Air Freshener 5">
+                <h3>Chillin Cherry</h3>
+                <p>₦3,700</p>
+                <button class="add-to-cart" data-name="Chillin Cherry" data-price="3700">Add to Cart</button>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card neon-card">
+                <img src="images/car6.png" alt="Air Freshener 6">
+                <h3>ElectroMist</h3>
+                <p>₦9,900</p>
+                <button class="add-to-cart" data-name="ElectroMist" data-price="0900">Add to Cart</button>
+            </div>
+            <!-- Product 7 -->
+            <div class="product-card neon-card">
+                <img src="images/car7.png" alt="Air Freshener 7">
+                <h3>Black Odor</h3>
+                <p>₦7,100</p>
+                <button class="add-to-cart" data-name="Black Odor" data-price="7100">Add to Cart</button>
+            </div>
+            <!-- Product 8 -->
+            <div class="product-card neon-card">
+                <img src="images/car8.png" alt="Air Freshener 8">
+                <h3>Aero</h3>
+                <p>₦1,300</p>
+                <button class="add-to-cart" data-name="Aero" data-price="1300">Add to Cart</button>
+            </div>
+            <!-- Product 9 -->
+            <div class="product-card neon-card">
+                <img src="images/car9.png" alt="Air Freshener 9">
+                <h3>EveLine</h3>
+                <p>₦3,600</p>
+                <button class="add-to-cart" data-name="EveLine" data-price="3600">Add to Cart</button>
+            </div>
+            <!-- Product 10 -->
+            <div class="product-card neon-card">
+                <img src="images/car10.png" alt="Air Freshener 10">
+                <h3>Gel Beads</h3>
+                <p>₦4,500</p>
+                <button class="add-to-cart" data-name="Gel Beads" data-price="4500">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>Shopping Cart <span id="cart-count-header">0</span></h3>
+        <button id="closeCartBtn" class="close-cart">×</button>
+    </div>
+
+    <ul id="cartItems" class="cart-items"></ul>
+
+    <div class="cart-summary">
+        <p>SUBTOTAL: <span id="cartTotal">₦0</span></p>
+        <a href="#" class="coupon">Have a Coupon?</a>
+        <button id="checkoutBtn" class="checkout-btn">CHECKOUT →</button>
+    </div>
+</div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

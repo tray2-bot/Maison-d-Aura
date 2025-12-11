@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragrance Store - Aroma Diffusers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Maison d’Aura</div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Pure Elixir</a></li>
+                <li><a href="aroma.html">Aromeo</a></li>
+                <li><a href="airfreshener.html">Car Cologne</a></li>
+                <li><a href="bodymist.html">AuraMists</a></li>
+                <li><a href="#" class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Space</h1>
+            <p>Discover our premium aroma diffusers for a soothing and elegant ambiance.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/aroma.png" alt="Aroma Diffusers">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Aroma Diffusers</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma1.png" alt="Aroma Diffuser 1">
+                <h3>Zen Mist</h3>
+                <p>₦18,000</p>
+                <button class="add-to-cart" data-name="Zen Mist" data-price="18000">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma2.png" alt="Aroma Diffuser 2">
+                <h3>Lavender Breeze</h3>
+                <p>₦22,500</p>
+                <button class="add-to-cart" data-name="Lavender Breeze" data-price="22500">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma3.png" alt="Aroma Diffuser 3">
+                <h3>Woodland Calm</h3>
+                <p>₦20,000</p>
+                <button class="add-to-cart" data-name="Woodland Calm" data-price="20000">Add to Cart</button>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma4.png" alt="Aroma Diffuser 4">
+                <h3>Ocean Serenity</h3>
+                <p>₦24,500</p>
+                <button class="add-to-cart" data-name="Ocean Serenity" data-price="24500">Add to Cart</button>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma5.png" alt="Aroma Diffuser 5">
+                <h3>Vanilla Cloud</h3>
+                <p>₦19,500</p>
+                <button class="add-to-cart" data-name="Vanilla Cloud" data-price="19500">Add to Cart</button>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma6.png" alt="Aroma Diffuser 6">
+                <h3>Rosewood Mist</h3>
+                <p>₦21,000</p>
+                <button class="add-to-cart" data-name="Rosewood Mist" data-price="21000">Add to Cart</button>
+            </div>
+            <!-- Product 7 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma7.png" alt="Aroma Diffuser 7">
+                <h3>Citrus Glow</h3>
+                <p>₦17,500</p>
+                <button class="add-to-cart" data-name="Citrus Glow" data-price="17500">Add to Cart</button>
+            </div>
+            <!-- Product 8 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma8.png" alt="Aroma Diffuser 8">
+                <h3>Jasmine Whisper</h3>
+                <p>₦23,500</p>
+                <button class="add-to-cart" data-name="Jasmine Whisper" data-price="23500">Add to Cart</button>
+            </div>
+            <!-- Product 9 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma9.png" alt="Aroma Diffuser 9">
+                <h3>Midnight Ember</h3>
+                <p>₦25,000</p>
+                <button class="add-to-cart" data-name="Midnight Oud" data-price="25000">Add to Cart</button>
+            </div>
+            <!-- Product 10 -->
+            <div class="product-card glass-card">
+                <img src="images/aroma10.png" alt="Aroma Diffuser 10">
+                <h3>Peaceful Garden</h3>
+                <p>₦20,500</p>
+                <button class="add-to-cart" data-name="Peaceful Garden" data-price="20500">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>Shopping Cart <span id="cart-count-header">0</span></h3>
+        <button id="closeCartBtn" class="close-cart">×</button>
+    </div>
+
+    <ul id="cartItems" class="cart-items"></ul>
+
+    <div class="cart-summary">
+        <p>SUBTOTAL: <span id="cartTotal">₦0</span></p>
+        <a href="#" class="coupon">Have a Coupon?</a>
+        <button id="checkoutBtn" class="checkout-btn">CHECKOUT →</button>
+    </div>
+</div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

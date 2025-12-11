@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragrance Store - Perfumes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Maison d’Aura</div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Pure Elixir</a></li>
+                <li><a href="aroma.html">Aromeo</a></li>
+                <li><a href="airfreshener.html">Car Cologne</a></li>
+                <li><a href="bodymist.html">AuraMists</a></li>
+                <li><a href="#" class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Signature Scent</h1>
+            <p>Explore our exclusive collection of premium perfumes.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/perfume.png" alt="Perfumes">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Perfumes</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="images/perfume1.png" alt="Perfume 1">
+                <h3>Habik</h3>
+                <p>₦240,000</p>
+                <button class="add-to-cart" data-name="Habik" data-price="240000">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="images/perfume2.png" alt="Perfume 2">
+                <h3>Matelot</h3>
+                <p>₦190,500</p>
+                <button class="add-to-cart" data-name="Matelot" data-price="190500">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="images/perfume3.png" alt="Perfume 3">
+                <h3>Parfums de Marly Layton</h3>
+                <p>₦210,500</p>
+                <button class="add-to-cart" data-name="Parfums de Marly Layton" data-price="210500">Add to Cart</button>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="images/perfume4.png" alt="Perfume 4">
+                <h3>Sauvage Eau de Parfum</h3>
+                <p>₦260,500</p>
+                <button class="add-to-cart" data-name="Sauvage Eau de Parfum" data-price="260500">Add to Cart</button>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="images/perfume5.png" alt="Perfume 5">
+                <h3>Valentino Uomo</h3>
+                <p>₦290,500</p>
+                <button class="add-to-cart" data-name="Valentino Uomo" data-price="290500">Add to Cart</button>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card">
+                <img src="images/perfume6.png" alt="Perfume 6">
+                <h3>Azzaro The Most Wanted</h3>
+                <p>₦220,000</p>
+                <button class="add-to-cart" data-name="Azzaro The Most Wanted" data-price="220000">Add to Cart</button>
+            </div>
+            <!-- Product 7 -->
+            <div class="product-card">
+                <img src="images/perfume7.png" alt="Perfume 7">
+                <h3>Armaf Club De Nuit Intense</h3>
+                <p>₦180,500</p>
+                <button class="add-to-cart" data-name="Armaf Club De Nuit Intense" data-price="180500">Add to Cart</button>
+            </div>
+            <!-- Product 8 -->
+            <div class="product-card">
+                <img src="images/perfume8.png" alt="Perfume 8">
+                <h3>Dior J'adore Eau de Parfum</h3>
+                <p>₦340,500</p>
+                <button class="add-to-cart" data-name="Dior J'adore Eau de Parfum" data-price="340500">Add to Cart</button>
+            </div>
+            <!-- Product 9 -->
+            <div class="product-card">
+                <img src="images/perfume9.png" alt="Perfume 9">
+                <h3>LIQUID BRUN</h3>
+                <p>₦200,000</p>
+                <button class="add-to-cart" data-name="LIQUID BRUN" data-price="200000">Add to Cart</button>
+            </div>
+            <!-- Product 10 -->
+            <div class="product-card">
+                <img src="images/perfume10.png" alt="Perfume 10">
+                <h3>Oud Muscama Latafa</h3>
+                <p>₦320,500</p>
+                <button class="add-to-cart" data-name="Oud Muscama Latafa" data-price="320500">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>Shopping Cart <span id="cart-count-header">0</span></h3>
+        <button id="closeCartBtn" class="close-cart">×</button>
+    </div>
+
+    <ul id="cartItems" class="cart-items"></ul>
+
+    <div class="cart-summary">
+        <p>SUBTOTAL: <span id="cartTotal">₦0</span></p>
+        <a href="#" class="coupon">Have a Coupon?</a>
+        <button id="checkoutBtn" class="checkout-btn">CHECKOUT →</button>
+    </div>
+</div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
